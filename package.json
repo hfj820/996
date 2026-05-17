@@ -1,0 +1,9 @@
+{
+  "name": "waimaitong-h5",
+  "version": "1.0.0",
+  "description": "外卖通 - 移动端 H5 外卖 App 原型还原",
+  "private": true,
+  "scripts": {
+    "start": "py -3 -m http.server 8080"
+  }
+}

@@ -1,0 +1,153 @@
+/* 外卖通 - 移动端 H5 全局样式 */
+:root {
+  --primary: #5b67f1;
+  --primary-dark: #4c56d9;
+  --pink: #ff4d8f;
+  --pink-light: #fff0f5;
+  --bg: #f5f6f8;
+  --text: #1a202c;
+  --text-secondary: #718096;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue",
+    "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overscroll-behavior-y: none;
+}
+
+.app-shell {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  background: var(--bg);
+  position: relative;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.06);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.status-bar {
+  height: 44px;
+  padding: 12px 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.bottom-nav {
+  padding-bottom: calc(8px + var(--safe-bottom));
+}
+
+.page-content {
+  padding-bottom: calc(80px + var(--safe-bottom));
+}
+
+.tag-promo {
+  border: 1px solid #fecaca;
+  color: #ef4444;
+  background: #fff;
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.tag-brand {
+  background: linear-gradient(135deg, #ff6b9d, #ff4d8f);
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  transition: opacity 0.2s;
+}
+.btn-primary:active {
+  opacity: 0.85;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0 16px 4px;
+}
+.carousel-track > * {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}
+
+.category-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.merchant-card:active,
+.restaurant-card:active,
+.product-row:active {
+  transform: scale(0.99);
+  transition: transform 0.1s;
+}
+
+.fab-star {
+  box-shadow: 0 8px 24px rgba(255, 77, 143, 0.4);
+}
+
+.cart-bar {
+  box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.12);
+}
+
+.qty-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.category-item.active {
+  background: white;
+  color: var(--primary);
+  font-weight: 600;
+  border-left: 3px solid var(--primary);
+}
+
+.payment-btn.active-wechat {
+  background: #07c160;
+  color: white;
+  border-color: #07c160;
+}
+.payment-btn.active-alipay {
+  background: #1677ff;
+  color: white;
+  border-color: #1677ff;
+}
